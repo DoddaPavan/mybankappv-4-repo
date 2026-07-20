@@ -18,17 +18,16 @@
         </center>
     </header>
     <nav> 
-         <a href="index.html">About</a> |
-        <a href="Loans.html">Loans</a> |
-        <a href="Branches.html">Branches</a>
-        <a href="registrationform.html">Registration form</a> |
-        <a href="interntbankingloginpage.html">login page</a> |
-        <a href="LoanEligibilityCheck.html">Loan Eligibility</a> |
-        <a href="EmiCalculator.html">EMI Calculator</a> |
-        <a href="CreditCardApplication.html">Credit Card</a> |
-        <a href="CustomerProfileupdate.html">Customer Profile</a> |
-        <a href="BranchFeedback.html">Branch Feedback</a>
-    <hr color="black">
+       <a href="01-index.html">About</a> |
+        <a href="02-Loans.html">Loans</a> |
+        <a href="03-Branches.html">Branches</a> |
+        <a href="04-registrationform.html">Registration form</a> |
+        <a href="05-interntbankingloginpage.html">login page</a> |
+        <a href="06-LoanEligibilityCheck.html">Loan Eligibility</a> |
+        <a href="07-EmiCalculator.html">EMI Calculator</a> |
+        <a href="08-CreditCardApplication.html">Credit Card</a> |
+        <a href="09-CustomerProfileupdate.html">Customer Profile</a> |
+        <a href="10-BranchFeedback.html">Branch Feedback</a>
     <main>
         <table border="1" align="center" cellpadding="10">
             <caption>
@@ -36,23 +35,24 @@
             </caption><br>
             <form>
                 <tr>
-                    <td><label>Nmae </label></td>
-                    <td> <input type="text"><br></td>
+                    <td><label>Name </label></td>
+                    <td> <input type="text" id="name" name="name" placeholder="Name"><br></td>
                 </tr>
                 <tr>
                     <td> <label>Annual Income</label>
                     </td>
-                    <td><input type="number"></td>
+                    <td><input type="number" id="annualincome" name="annualincome" placeholder="Annual Income">
                 </tr>
                 <tr>
                     <td> <label>Existing EMI</label>
                     </td>
-                    <td><input type="number"></td>
+                    <td><input type="number" id="existingemi" name="existingemi" placeholder="Existing EMI">
+                    </td>
                 </tr>
                 <tr>
                     <td> <label>Employement</label></td>
-                    <td><input type="radio" value="Male" id="Salaried1" name="salary">Salaried
-                        <input type="radio" value="Female" id="Business1" name="salary">Bussiness
+                    <td><input type="radio" value="Male" id="Salaried1" name="salary" placeholder="Employement">Salaried
+                        <input type="radio" value="Female" id="Business1" name="salary" placeholder="Employement">Bussiness
                     </td>
                 </tr>
                 <tr>
@@ -67,11 +67,11 @@
                 <tr>
                     <td> <label>Loan Amount</label>
                     </td>
-                    <td><input type="number"></td>
+                    <td><input type="number" id="loanamount" name="loanamount" placeholder="Loan Amount"></td>
                 </tr>
                 <tr>
                     <td> <label>Start Date </label></td>
-                    <td> <input type="date"><br></td>
+                    <td> <input type="date" id="startdate" name="startdate" placeholder="Start Date"><br></td>
                 </tr>
                 <tr>
                     <td> <label>Purpose</label></td>
